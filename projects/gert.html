@@ -68,7 +68,7 @@ ul.evid li{margin:10px 0}
 <ul>
 <li>A FastAPI backend and a Next.js frontend. The current candidate, ercot-delta-quantile-v1.4, is a quantile model of load change. The calibration gate was written before the evaluation window was opened; a candidate that fails is not served — the forecast endpoint returns 503 — and the decision is published either way.</li>
 <li>The public Historical Lab: 216 hours of measured ERCOT load in three 72-hour windows. Every result can be downloaded and independently recomputed; no account is required. Official site <a class="src" href="https://gertgrid.space">gertgrid.space</a>; tool <a class="src" href="https://gert-d.vercel.app">gert-d.vercel.app</a>.</li>
-<li>The PJM-Cold-Calibration-Benchmark: four extreme cold events, 3 model classes &#215; 5 calibrators, each evaluated chronologically and by leave-one-event-out. The protocol is published in the benchmark&#8217;s <a class="src" href="https://github.com/DresdenGman/PJM-Cold-Calibration-Benchmark/tree/main/preregistration">preregistration/</a>.</li>
+<li>The PJM-Cold-Calibration-Benchmark (version 2.0.0): 38 weather-defined extreme-cold events in PJM, MISO, ERCOT, SPP, NYISO and ISO-NE (2014–2026), evaluated chronologically with only information available when each forecast was issued. Plans and results are in the <a class="src" href="https://github.com/DresdenGman/PJM-Cold-Calibration-Benchmark">benchmark repository</a>.</li>
 </ul>
 </section>
 <section>
@@ -78,10 +78,10 @@ ul.evid li{margin:10px 0}
 <li><b>v1.4 was not promoted.</b> Against the pre-set gate of absolute coverage error &#8804; 0.03, the recorded errors are Q90 0.035417, Q95 0.04375, Q99 0.031667. Source: <a class="src" href="https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-/blob/main/docs/DECISION_RECORD_ERCOT_v1_4.md">decision record</a> and the <a class="src" href="https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-/blob/main/evidence/ercot_v1_4_validation.json">evidence JSON</a>.</li>
 <li><b>Skilled, and still rejected.</b> Pinball skill against the frozen seasonal baseline ran +0.76 to +0.84 across quantiles. It did not buy promotion: the calibration gate is the decision, not the skill score. Source: the same <a class="src" href="https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-/blob/main/docs/DECISION_RECORD_ERCOT_v1_4.md">decision record</a>.</li>
 <li><b>Historical Lab: 216 hours.</b> In the summer-2023 window at an assumed 80,000 MW capacity, observed load exceeds capacity for 21 hours (66,683 MWh unserved-energy proxy); with a 5% load reduction, 7 hours and 4,458 MWh. Sources: <a class="src" href="https://doi.org/10.5281/zenodo.22975251">dataset DOI 10.5281/zenodo.22975251</a> and the <a class="src" href="https://gert-d.vercel.app">lab</a>.</li>
-<li><b>Tests: 142 backend and 51 frontend</b>, passing on 2026-11-17 — the tool site&#8217;s own footer, <a class="src" href="https://gert-d.vercel.app">gert-d.vercel.app</a>. The earlier count, 141 backend and 50 frontend on 2026-11-09, is kept in the <a class="src" href="../proof.html#gert">claim index</a>.</li>
+<li><b>Tests: 147 backend and 83 frontend</b>, passing on 2026-12-05 (<a class="src" href="https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-">repository</a>). Earlier counts — 141 and 50 on 2026-11-09, 142 and 51 on 2026-11-17 — are kept in the <a class="src" href="../proof.html#gert">claim index</a>.</li>
 <li><b>Archives.</b> Software: <a class="src" href="https://doi.org/10.5281/zenodo.23982226">DOI 10.5281/zenodo.23982226</a> (v1.2.0, 2026-11-05). Dataset: <a class="src" href="https://doi.org/10.5281/zenodo.22975251">DOI 10.5281/zenodo.22975251</a> (v1, 2026-09-26).</li>
-<li id="pjm"><b>PJM cold-event benchmark.</b> Day-ahead QR-GBT 90% interval coverage fell to 12.5% during the 2014 polar vortex, against 65.7% over the 2014 evaluation period; 0 of 18 repair cells passed. Retrospective leave-one-event-out evaluation overstates the Mondrian calibrators&#8217; coverage by +11.6 and +21.2 percentage points against chronological evaluation. Sources: <a class="src" href="https://github.com/DresdenGman/PJM-Cold-Calibration-Benchmark">benchmark repository</a> and <a class="src" href="https://doi.org/10.5281/zenodo.24010850">DOI 10.5281/zenodo.24010850</a>.</li>
-<li><b>Two pilots are on record:</b> Session 1 in May 2026 and Session 2 on 2026-09-08 (<a class="src" href="https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-/blob/main/docs/FEEDBACK.md">docs/FEEDBACK.md</a>). That document reports 115+ participants across both sessions and 57 analysed survey responses. These totals are organiser-reported and unverified, with no raw responses, and are not adoption evidence.</li>
+<li id="pjm"><b>PJM cold-event benchmark.</b> Across 38 extreme-cold events in six U.S. power systems (version 2.0.0), conformal 90% day-ahead load intervals calibrated on earlier winters cover 0.64 of event hours against 0.84 of winter hours: a gap of 20.3 percentage points (95% interval 10.0–30.5). That pooled analysis was not pre-specified; the 13 pre-specified primary events alone are inconclusive (12.9 points, −5.0 to 30.8). Versions 1.0–1.2, which studied four PJM events, are superseded. Sources: <a class="src" href="https://github.com/DresdenGman/PJM-Cold-Calibration-Benchmark">benchmark repository</a> and <a class="src" href="https://doi.org/10.5281/zenodo.24010849">DOI 10.5281/zenodo.24010849</a>.</li>
+<li><b>Two pilots are on record:</b> Session 1 in May 2026 and Session 2 on 2026-09-08 (<a class="src" href="https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-/blob/main/docs/FEEDBACK.md">docs/FEEDBACK.md</a>). That document reports 115+ participants across both sessions and 57 analysed survey responses. I organised and ran both sessions; these totals are my own count, unverified, with no raw responses, and are not adoption evidence.</li>
 <li><b>Community ledger:</b> 4 organiser-forwarded reports, 2 hands-on core completions (self-reported), 0 independent retests (<a class="src" href="https://gert-d.vercel.app/community">community page</a>, updated 2026-09-25). A record of what happened — not adoption evidence.</li>
 </ul>
 </section>
@@ -97,6 +97,7 @@ ul.evid li{margin:10px 0}
 <li><b>2026-11-05</b> — software DOI, v1.2.0.</li>
 <li><b>2026-11-06</b> — PJM benchmark DOI.</li>
 <li><b>2026-11-17</b> — tool footer: 142 backend and 51 frontend tests passing.</li>
+<li><b>2026-12-05</b> — 147 backend and 83 frontend tests passing.</li>
 </ul>
 </section>
 <section>
@@ -106,7 +107,7 @@ ul.evid li{margin:10px 0}
 <li>The v1.4 validation window is 96 hours — small for tail quantiles. The decision record states that this alone would not support promotion, independent of the gate result.</li>
 <li>GERT is decision-support research, not an autonomous grid controller, and it is not deployed on an operating network.</li>
 <li>The PJM benchmark has 1 submission; its git history cannot prove the preregistration predates the results, and the 2014 modelling table is not published with the repository.</li>
-<li>A next candidate (v1.5) is pre-registered as a plan. It is not completed, and no result is claimed for it.</li>
+<li>A v1.5 candidate has been evaluated, but its freeze was committed after its evaluation window closed, so it is not a prospective pre-registration, and its record is not yet on the main branch.</li>
 </ul>
 </section>
 <section>
