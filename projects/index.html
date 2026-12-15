@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>More projects — Dresden Goehner</title>
-<meta name="description" content="Public work with a record solid enough to check, beyond the six exhibits on the homepage: FutureOS, the PJM Cold-Calibration Benchmark and The Backtest That Lied, a self-falsification report. Each card carries one piece of checkable evidence.">
+<meta name="description" content="Public work beyond the eight exhibits on the homepage: the PJM Cold-Calibration Benchmark, The Backtest That Lied, three design studies shown as renders, Nexus Club OS and a short essay. Each card says what can be checked, or what has not been done yet.">
 <link rel="canonical" href="https://dresdengoehner.com/projects">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dresden Goehner">
 <meta property="og:title" content="More projects — Dresden Goehner">
-<meta property="og:description" content="Three more pieces of public work with checkable records: FutureOS, the PJM cold-calibration benchmark and The Backtest That Lied.">
+<meta property="og:description" content="Seven more pieces of public work: the PJM cold-calibration benchmark, The Backtest That Lied, Form Follows Force, Tactile Math Atlas, the Code Rain Ring, Nexus Club OS and an essay.">
 <meta property="og:url" content="https://dresdengoehner.com/projects">
 <meta property="og:image" content="https://dresdengoehner.com/og.png">
 <meta property="og:image:width" content="1200">
@@ -17,7 +17,7 @@
 <meta property="og:image:alt" content="Dresden Goehner. Building decision systems that make uncertainty visible.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="More projects — Dresden Goehner">
-<meta name="twitter:description" content="Three more pieces of public work with checkable records: FutureOS, the PJM cold-calibration benchmark and The Backtest That Lied.">
+<meta name="twitter:description" content="Seven more pieces of public work: the PJM cold-calibration benchmark, The Backtest That Lied, Form Follows Force, Tactile Math Atlas, the Code Rain Ring, Nexus Club OS and an essay.">
 <meta name="twitter:image" content="https://dresdengoehner.com/og.png">
 <meta name="twitter:image:alt" content="Dresden Goehner. Building decision systems that make uncertainty visible.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -33,6 +33,11 @@
 .card h3{font-family:Archivo,sans-serif;font-weight:800;font-size:22px;line-height:1.12;letter-spacing:-.02em;margin:8px 0 10px}
 .card p{font-size:14px;color:#cfccc5}
 .card p+p{margin-top:10px}
+.card figure{margin:0 0 16px}
+.card figure img{display:block;width:100%;height:auto;background:#0b0b0b}
+.card figcaption{color:var(--dim);font-size:12px;margin-top:8px}
+.cards.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1000px){.cards.three{grid-template-columns:1fr}}
 .card .links{margin-top:14px;font-size:13px}
 @media(max-width:820px){.cards{grid-template-columns:1fr}}
 </style>
@@ -50,19 +55,13 @@
 <header class="page">
 <p class="cap">More projects · public record only</p>
 <h1>More projects</h1>
-<p class="lede">Public work with a record solid enough to check. This is not a list of every repository, and it is not a seventh exhibit. Each card: one line, the links, and one piece of checkable evidence. The six exhibits live on the homepage: <a class="src" href="glasses.html">QuietFrame</a>, <a class="src" href="gert.html">GERT</a>, <a class="src" href="epsilon.html">EPSILON</a>, <a class="src" href="../contributions.html">open-source contributions</a>, the AA Club, and Proof to AI.</p>
+<p class="lede">Public work with a record solid enough to check. This is not a list of every repository, and none of it is an exhibit. Each card: one line, the links, and what can be checked — or what has not been done yet. The eight exhibits live on the homepage: <a class="src" href="glasses.html">QuietFrame</a>, <a class="src" href="gert.html">GERT</a>, <a class="src" href="epsilon.html">EPSILON</a>, <a class="src" href="futureos.html">FutureOS</a>, <a class="src" href="../contributions.html">open-source contributions</a>, the AA Club, Proof to AI and QuietForecast.</p>
 </header>
 <main>
 <section aria-label="Projects with a checkable record">
 <p class="cap kicker">On the record</p>
-<h2>Three projects, each with its evidence</h2>
+<h2>Two research records</h2>
 <div class="cards">
-<article class="card">
-<p class="cap repo">Decision OS · live product</p>
-<h3>FutureOS</h3>
-<p>Decisions should remember why they changed. FutureOS turns a decision into a contract before anyone acts — the question, a probability, a success rule, a deadline — then tracks how the belief updates until it resolves, and keeps each update you record, with the evidence you cite. The original forecast is scored with the Brier rule, so later updates cannot improve the score; separating process from luck is a written reflection, not a computed score. Loop: frame, forecast, update, resolve.</p>
-<p class="links"><a class="src" href="futureos.html">Full record</a> · <a class="src" href="https://futureos.space/">Open FutureOS</a></p>
-</article>
 <article class="card">
 <p class="cap repo">Benchmark · energy</p>
 <h3>PJM Cold-Calibration Benchmark</h3>
@@ -78,11 +77,55 @@
 </article>
 </div>
 </section>
-<section aria-label="Held for later">
-<p class="cap kicker">Held for later</p>
-<h2>Not yet</h2>
-<p><b>Code Rain Ring</b> — a public repository with a solid CadQuery parametric enclosure. Design credit: inspired by Daniel Idle.</p>
-<p class="note">Private repositories, infrastructure repositories and forks are not listed here: a link that cannot be opened cannot be checked.</p>
+<section aria-label="Design studies">
+<p class="cap kicker">Design studies</p>
+<h2>Three objects, shown as renders</h2>
+<p class="note">None of these has left the computer yet. Each picture is a render, and each caption says what kind.</p>
+<div class="cards three" style="margin-top:20px">
+<article class="card">
+<figure><img src="../assets/projects/form-follows-force.jpg" width="1400" height="641" alt="Form Follows Force: a chair, a bridge model and a lamp stand shaped by topology optimization, Blender render of the STL files" loading="lazy"><figcaption>Blender render of the STL files</figcaption></figure>
+<p class="cap repo">Structural design · simulation study</p>
+<h3>Form Follows Force</h3>
+<p>A chair, a lamp and a bridge model in which every gram of material was placed by a load, and a ledger of where that idea won and where it lost. In linear-elastic simulation, conventional twins built from exactly the same amount of material deflect 4.9&#215; to 5.5&#215; as much.</p>
+<p>Not yet: nothing has been printed or load-tested.</p>
+<p class="links"><a class="src" href="https://github.com/DresdenGman/Form-Follows-Force">Repository</a></p>
+</article>
+<article class="card">
+<figure><img src="../assets/projects/tactile-math-atlas.jpg" width="1400" height="621" alt="Tactile Math Atlas: six tactile math plates with braille labels, from a linear graph to the Riemann zeta function, renders of the meshes" loading="lazy"><figcaption>Renders of the meshes, not photographs</figcaption></figure>
+<p class="cap repo">Accessibility · mathematics</p>
+<h3>Tactile Math Atlas</h3>
+<p>A graph you can read with your hands, hear left to right, and have explained aloud: 28 3D-printable plates for blind and low-vision students, from y = x to the Riemann zeta function, each with a spoken tour and a tone file.</p>
+<p>Not yet: nothing has been printed, reviewed by a braille transcriber, or tried with a blind or low-vision student.</p>
+<p class="links"><a class="src" href="https://dresdengman.github.io/Tactile-Math-Atlas/site/">Open the atlas</a></p>
+</article>
+<article class="card">
+<figure><img src="../assets/projects/code-rain-ring.jpg" width="1400" height="641" alt="Code Rain Ring: left, AI-assisted concept render of a square-headed metal ring with green code rain; right, exploded CAD render of glass, OLED, PCB, batteries, cover strip and charging socket" loading="lazy"><figcaption>Left: AI-assisted concept render based on the CAD · right: direct CAD render, exploded</figcaption></figure>
+<p class="cap repo">Wearable · parametric CAD</p>
+<h3>Code Rain Ring</h3>
+<p>A metal ring with Matrix-style code rain on a 0.66" OLED: tap to wake, magnetic charging, a head about 4.15 mm thick, in two sizes. Designed in parametric CAD (Python + CadQuery) over 10 iterations. Design credit: inspired by Daniel Idle&#8217;s Digital Rain Ring.</p>
+<p>Not yet: the repository lists open issues, including how the display goes into the shell.</p>
+<p class="links"><a class="src" href="https://github.com/DresdenGman/code-rain-ring">Repository</a></p>
+</article>
+</div>
+</section>
+<section aria-label="Also">
+<p class="cap kicker">Also</p>
+<h2>A tool and an essay</h2>
+<div class="cards">
+<article class="card">
+<p class="cap repo">School software · bilingual</p>
+<h3>Nexus Club OS</h3>
+<p>A bilingual (English / Chinese) club platform for my school: club directory, membership applications, activity coordination and approvals in one workspace. It is a code project; no usage numbers are claimed.</p>
+<p class="links"><a class="src" href="https://github.com/DresdenGman/nexus-club-os">Repository</a></p>
+</article>
+<article class="card">
+<p class="cap repo">Essay · November 2026</p>
+<h3>Why Prove It Yourself?</h3>
+<p>If AI can generate a proof of almost anything, why do people still write proofs by hand? &#8220;AI made generating answers cheap. It did not make mattering who checked them cheap.&#8221;</p>
+<p class="links"><a class="src" href="https://github.com/DresdenGman/why-prove">Read the essay</a> · <a class="src" href="../math.html">My Math Stack Exchange answers</a></p>
+</article>
+</div>
+<p class="note" style="margin-top:20px">Private repositories, infrastructure repositories and forks are not listed here: a link that cannot be opened cannot be checked. Tactile Math Atlas links to its public site for that reason.</p>
 </section>
 </main>
 <footer>

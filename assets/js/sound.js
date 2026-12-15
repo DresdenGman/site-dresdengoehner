@@ -420,7 +420,7 @@
    * On a detected beat (the same detector that drives the type, so at least
    * 380 ms apart) one or two small note glyphs (quarter, eighth, two beamed
    * eighths, two double-beamed) rise 60-120 px with a little drift and
-   * rotation and fade out over 1.5-2.5 s. White / grey, now and then yellow.
+   * rotation and fade out over 1.5-2.5 s. White / grey, now and then aqua.
    * They live in one aria-hidden, pointer-events:none layer that scrolls with the page, are drawn
    * as inline SVG (same on every platform), use pooled nodes (11 live + 1 chip note at
    * most, 3 + 1 on phones) and animate only transform and opacity with the Web
@@ -443,7 +443,7 @@
     '<symbol id="dg-n3" viewBox="0 0 32 32"><ellipse cx="7" cy="26" rx="6" ry="4.2" transform="rotate(-22 7 26)"/><ellipse cx="24" cy="23" rx="6" ry="4.2" transform="rotate(-22 24 23)"/><rect x="11" y="7" width="2" height="19"/><rect x="28" y="4" width="2" height="19"/><path d="M11 7 L30 4 L30 9.6 L11 12.6Z"/></symbol>' +
     '<symbol id="dg-n4" viewBox="0 0 32 32"><ellipse cx="7" cy="26" rx="6" ry="4.2" transform="rotate(-22 7 26)"/><ellipse cx="24" cy="23" rx="6" ry="4.2" transform="rotate(-22 24 23)"/><rect x="11" y="5" width="2" height="21"/><rect x="28" y="2" width="2" height="21"/><path d="M11 5 L30 2 L30 7 L11 10Z"/><path d="M11 11.2 L30 8.2 L30 13.2 L11 16.2Z"/></symbol>';
   var NOTE_TEXT = 'h1,h2,h3,h4,p,li,blockquote,figcaption,dt,dd,td,th,label,a,button,.cap,.num b,.num span,.claim,.q,.ln .w,.big,.code,.lang';
-  var NOTE_COLORS = ['#f4f1ea', '#f4f1ea', '#f4f1ea', '#b9b6af', '#8f8c86', '#f2e600'];
+  var NOTE_COLORS = ['#f4f1ea', '#f4f1ea', '#f4f1ea', '#b9b6af', '#8f8c86', '#4dd9c0'];
 
   function noteMax() {
     var small = false;
@@ -504,7 +504,7 @@
   // 0 = blocked by body text; 1 = free; 2 = free of body text but it crosses
   // display type (the big headline words). Notes carry a thin dark outline, so
   // they stay readable over white letters; they are only sent there when the
-  // free space has run out, and then half of them are yellow. The path is walked in 6 steps (about
+  // free space has run out, and then half of them are aqua. The path is walked in 6 steps (about
   // 20 px apart, so the boxes overlap) and each box is tested against every
   // text rectangle.
   function pathFree(x, y, size, rise, drift, rects) {
